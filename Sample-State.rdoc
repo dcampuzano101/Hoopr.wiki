@@ -57,5 +57,14 @@
         photo: "n/a"
       }
     }
-  }
+  },
+  ui: {
+    ???????
+  },
+  errors: {
+    login: ["Invalid username/password combination"],
+    reviewForm: ["Review body cannot be blank"],
+    businessForm: ["Business name cannot be blank"],
+  },
+  session: { currentUser: 1 }
 }
