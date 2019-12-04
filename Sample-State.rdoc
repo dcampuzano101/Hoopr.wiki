@@ -1,4 +1,4 @@
-{
+    {
   entities: {
     users: {
       1: {
@@ -67,4 +67,4 @@
     businessForm: ["Business name cannot be blank"],
   },
   session: { currentUser: 1 }
-}
+    }
