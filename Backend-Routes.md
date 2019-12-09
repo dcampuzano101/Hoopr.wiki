@@ -20,9 +20,9 @@
 
 
 ## reviews
-   * GET /api/biz/:bizId/reviews/:reviewId - returns user review for business
+   * GET /api/reviews/:reviewId - returns user review for business
+   * GET /api/biz/:bizId/reviews - displays all review for business profile
    * POST /api/biz/:bizId/reviews - creates review for business profile
-   * DELETE /api/biz/:bizId/reviews/:reviewId - deletes review for business profile
-   * PATCH /api/biz/:bizId/reviews/:reviewId - edit review for business profile
-   * DELETE /api/biz/:bizId/reviews/:reviewId - deletes review for business profile
+   * DELETE /api/reviews/:reviewId - deletes review for business profile
+   * PATCH /api/reviews/:reviewId - edit review for business profile
 
