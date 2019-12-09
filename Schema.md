@@ -34,23 +34,6 @@
 * index on id, unique: true
 * index on owner_id, unique: true
 
-
-### Reviews
-
-| column name 	| data type 	| details                        	|
-|-------------	|-----------	|--------------------------------	|
-| business_id 	| integer   	| not null, foreign key, indexed 	|
-| user_id     	| integer   	| not null, foreign key, indexed 	|
-| rating      	| integer   	| not null                       	|
-| body        	| text      	| not null                       	|
-| photo_url   	| string    	|                                	|
-| created_at      	| datetime  	| not null                  	|
-| updated_at      	| datetime  	| not null                  	|
-
-* index on id, unique: true
-* index on business_id, refers to businesses table
-* index on user_id, refers to users table
-
 ### Categories
 
 | column name 	| data type 	| details                        	|
@@ -70,3 +53,19 @@
 
 * index on category_id, refers to categories table
 * index on business_id, refers to businesses table
+
+### Reviews
+
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| business_id 	| integer   	| not null, foreign key, indexed 	|
+| user_id     	| integer   	| not null, foreign key, indexed 	|
+| rating      	| integer   	| not null                       	|
+| body        	| text      	| not null                       	|
+| photo_url   	| string    	|                                	|
+| created_at      	| datetime  	| not null                  	|
+| updated_at      	| datetime  	| not null                  	|
+
+* index on id, unique: true
+* index on business_id, refers to businesses table
+* index on user_id, refers to users table
