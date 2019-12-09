@@ -16,10 +16,8 @@
 
 ## business
    * GET /api/biz/:bizId - returns business profile
-   * POST /api/biz - creates business profile
-   * DELETE /api/biz/:bizId - deletes business profile
-   * PATCH /api/biz/:bizId - edit business profile
-   * DELETE /api/biz/:bizId - deletes business profile
+   * GET /api/biz/ returns multiple business'
+
 
 ## reviews
    * GET /api/biz/:bizId/reviews/:reviewId - returns user review for business
