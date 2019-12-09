@@ -18,12 +18,20 @@ The following routes will be rendered between Header and HotBusinesses.
        * ReviewIndex
             * ReviewItem
        * RelatedBizComponent
+   * bizCardComponent
+       *
 
 * /user/:userId
    * UserProfileComponent
        * UserReviewIndex
             * UserReviewItem
        * RelatedBizComponent
+
+* /search?query
+   * MapComponent
+   * FilterComponent
+   * BusinessListComponent
+   * BusinessListItemComponent
 
 * /login
    * NewSessionForm
