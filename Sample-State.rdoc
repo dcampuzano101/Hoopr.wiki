@@ -4,12 +4,18 @@
       1: {
         id: 1,
         username: "dcampuzano",
-        authored_reviews: [2, 3],
+        authoredReviews: [2, 3],
+        reviewIds: [],
+        latitude: 32.23,
+        longitude: 42.44
       },
       2: {
         id: 2,
         username: "kingjames",
-        authored_reviews: [1]
+        authoredReviews: [1],
+        reviewIds: [],
+        latitude: 23.23,
+        longitude: 06.06
       }
     },
     businesses: {
@@ -20,7 +26,8 @@
         telephone: "1-800-GET-WALT",
         email: "elpadrino@lospollos.com",
         website: "www.lospolloshermanos.com",
-        rating: 4.5
+        rating: 4.5,
+        reviewIds: []
       },
       2: {
         id: 2,
@@ -28,7 +35,8 @@
         address: "Macdougal St and 6th Ave",
         telephone: "n/a",
         email: "getbuckets@hoops.com",
-        rating: 3.5
+        rating: 3.5,
+        reviewIds: []
       }
       3: {
         id: 3,
@@ -36,22 +44,23 @@
         address: "Promenade Brooklyn Heights",
         telephone: "n/a",
         email: "brooklynbridgepark@bbp.org",
-        rating: 5
+        rating: 5,
+        reviewIds: []
       }
     },
     reviews: {
       1: {
         id: 1,
-        username: "dcampuzano",
-        business_name: "West 4th St. Courts",
+        userId: 1
+        businessId: 2
         rating: 3,
         body: "too much talking, not enough playing",
         photo: "www.imgur.com/west4th.jpg"
       },
       2: {
         id: 2,
-        username: "kingjames",
-        business_name: "Los Pollos Hermanos",
+        userId: 2,
+        businessId: 3,
         rating: 5,
         body: "best damn chicken i ever had!",
         photo: "n/a"
