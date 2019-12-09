@@ -28,6 +28,3 @@
    * PATCH /api/biz/:bizId/reviews/:reviewId - edit review for business profile
    * DELETE /api/biz/:bizId/reviews/:reviewId - deletes review for business profile
 
-## check-ins
-   * POST /api/biz/:bizId/check-ins - creates review for business profile
-   * DELETE /api/biz/:bizId/check-ins/:checkinId - deletes review for business profile
