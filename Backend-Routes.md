@@ -7,9 +7,8 @@
 # API Endpoints
 
 ## users
-   * GET /api/users - returns user profile
+   * GET /api/users/:userId - returns user profile
    * POST /api/users - creates user profile
-   * DELETE /api/users - deletes user profile
   
 ## session
    * POST /api/session - creates user's session
