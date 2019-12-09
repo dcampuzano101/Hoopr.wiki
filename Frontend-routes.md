@@ -19,7 +19,7 @@ The following routes will be rendered between Header and HotBusinesses.
             * ReviewItem
        * RelatedBizComponent
    * bizCardComponent
-       *
+       
 
 * /user/:userId
    * UserProfileComponent
